@@ -1,0 +1,36 @@
+# --- Entorno virtual ---
+venv/
+env/
+.venv/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+
+# --- Datos y modelos (pesados, no van a git) ---
+data/raw/
+data/processed/*.csv
+!data/processed/.gitkeep
+models/*.keras
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Jupyter (por si se abre algún notebook suelto) ---
+.ipynb_checkpoints/
+
+# --- Editor / SO ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
